@@ -1,0 +1,187 @@
+[
+  {
+    "id": "edgesim",
+    "year": 2026,
+    "title": "EdgeSim: Firmware vulnerability detection with control transfer-enhanced binary code similarity detection",
+    "authors": [
+      "Li Liu",
+      "Shen Wang",
+      "Xunzhi Jiang"
+    ],
+    "venue": "Information and Software Technology",
+    "volume": "192",
+    "pages": "108020",
+    "doi": "10.1016/j.infsof.2026.108020",
+    "category": "software",
+    "type": "journal",
+    "selected": false,
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "id": "decodet5",
+    "year": 2026,
+    "title": "DECodeT5: A Lightweight and Efficient Neural Decompiler With Assembly Semantic Assistance",
+    "authors": [
+      "Li Liu",
+      "Fanghui Sun",
+      "Shen Wang",
+      "Xunzhi Jiang"
+    ],
+    "venue": "IEEE Internet of Things Journal",
+    "volume": "13",
+    "pages": "16388–16402",
+    "doi": "10.1109/JIOT.2026.3659328",
+    "category": "binary",
+    "type": "journal",
+    "selected": false,
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "id": "uda",
+    "year": 2025,
+    "title": "UDA: Unified Pretraining for Multiarchitecture Binary Disassembly",
+    "authors": [
+      "Xunzhi Jiang",
+      "Shen Wang",
+      "Yuxin Gong",
+      "Li Liu",
+      "Tingyue Yu",
+      "Xiangzhan Yu"
+    ],
+    "venue": "IEEE Internet of Things Journal",
+    "volume": "12",
+    "pages": "27291–27306",
+    "doi": "10.1109/JIOT.2025.3562205",
+    "category": "binary",
+    "type": "journal",
+    "selected": true,
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "id": "purification",
+    "year": 2025,
+    "title": "Adversarial purification using random encoding networks",
+    "authors": [
+      "Yuxin Gong",
+      "Shen Wang",
+      "Xunzhi Jiang",
+      "Tingyue Yu",
+      "Fanghui Sun"
+    ],
+    "venue": "Applied Soft Computing",
+    "volume": "183",
+    "pages": "113604",
+    "doi": "10.1016/j.asoc.2025.113604",
+    "category": "ai",
+    "type": "journal",
+    "selected": false,
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "id": "unibin",
+    "year": 2025,
+    "title": "UniBin: Assembly semantic-enhanced binary vulnerability detection without disassembly",
+    "authors": [
+      "Li Liu",
+      "Shen Wang",
+      "Xunzhi Jiang"
+    ],
+    "venue": "Information Sciences",
+    "volume": "691",
+    "pages": "121605",
+    "doi": "10.1016/j.ins.2024.121605",
+    "category": "software",
+    "type": "journal",
+    "selected": false,
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "id": "haformer",
+    "year": 2024,
+    "title": "HAformer: Semantic fusion of hex machine code and assembly code for cross-architecture binary vulnerability detection",
+    "authors": [
+      "Xunzhi Jiang",
+      "Shen Wang",
+      "Yuxin Gong",
+      "Tingyue Yu",
+      "Li Liu",
+      "Xiangzhan Yu"
+    ],
+    "venue": "Computers & Security",
+    "volume": "145",
+    "pages": "104029",
+    "doi": "10.1016/j.cose.2024.104029",
+    "category": "software",
+    "type": "journal",
+    "selected": true,
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "id": "distillation",
+    "year": 2024,
+    "title": "Improving adversarial robustness using knowledge distillation guided by attention information bottleneck",
+    "authors": [
+      "Yuxin Gong",
+      "Shen Wang",
+      "Tingyue Yu",
+      "Xunzhi Jiang",
+      "Fanghui Sun"
+    ],
+    "venue": "Information Sciences",
+    "volume": "665",
+    "pages": "120401",
+    "doi": "10.1016/j.ins.2024.120401",
+    "category": "ai",
+    "type": "journal",
+    "selected": false,
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "id": "graphmatching",
+    "year": 2023,
+    "title": "Adversarial example detection using semantic graph matching",
+    "authors": [
+      "Yuxin Gong",
+      "Shen Wang",
+      "Xunzhi Jiang",
+      "Liyao Yin",
+      "Fanghui Sun"
+    ],
+    "venue": "Applied Soft Computing",
+    "volume": "141",
+    "pages": "110317",
+    "doi": "10.1016/j.asoc.2023.110317",
+    "category": "ai",
+    "type": "journal",
+    "selected": false,
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "id": "kcfuzz",
+    "year": 2021,
+    "title": "KCFuzz: Directed Fuzzing Based on Keypoint Coverage",
+    "authors": [
+      "Shen Wang",
+      "Xunzhi Jiang",
+      "Xiangzhan Yu",
+      "Shuai Sun"
+    ],
+    "venue": "ICAIS",
+    "volume": "",
+    "pages": "312–325",
+    "doi": "10.1007/978-3-030-78609-0_27",
+    "category": "software",
+    "type": "conference",
+    "selected": false,
+    "pdf": "",
+    "code": ""
+  }
+]

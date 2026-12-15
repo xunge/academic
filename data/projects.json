@@ -1,0 +1,30 @@
+[
+  {
+    "name": "PatchIR-Next",
+    "type": "LLVM · C++",
+    "status": "open",
+    "url": "https://github.com/xunge/PatchIR-Next",
+    "title": {
+      "en": "Semantic patch representation",
+      "zh": "语义补丁中间表示"
+    },
+    "description": {
+      "en": "Semantic alignment and change representation for LLVM IR before and after code modifications.",
+      "zh": "面向修改前后 LLVM IR 的语义对齐与补丁差分表示。"
+    }
+  },
+  {
+    "name": "Binary Studio",
+    "type": "Reverse engineering",
+    "status": "open",
+    "url": "https://github.com/xunge/binary-studio",
+    "title": {
+      "en": "Multi-engine reverse engineering",
+      "zh": "多引擎二进制逆向分析"
+    },
+    "description": {
+      "en": "A desktop environment for binary analysis, disassembly, decompilation and cross-engine comparison.",
+      "zh": "面向二进制程序分析、反汇编、反编译及跨引擎结果比较的桌面工具。"
+    }
+  }
+]

@@ -1,0 +1,4 @@
+[
+ {"code":"B09423600","title":{"en":"Network and Information Security","zh":"网络与信息安全"},"description":{"en":"Cryptography, network protocols, system and application security, intrusion detection and security management.","zh":"密码学、网络协议安全、系统与应用安全、入侵检测及安全管理。"},"lecture":32,"lab":8,"semester":6,"materials":[]},
+ {"code":"B09424200","title":{"en":"Artificial Intelligence Security","zh":"人工智能安全"},"description":{"en":"Adversarial learning, data poisoning, backdoors, privacy, LLM security and agent security.","zh":"对抗学习、数据投毒、模型后门、隐私保护、大语言模型安全及智能体安全。"},"lecture":24,"lab":16,"semester":7,"materials":[]}
+]
