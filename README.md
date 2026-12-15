@@ -1,6 +1,6 @@
 # Academic Studio · 姜训智个人学术主页
 
-双语、多页面、静态学术主页。Node.js 原生构建，不需要 npm install、后端、数据库或第三方 CDN。GitHub Pages 自动部署。默认域名 https://academic.xungejiang.com，原博客保持 https://xunge.github.io/。
+双语、多页面、静态学术主页。Node.js 原生构建，不需要 npm install、后端、数据库或第三方 CDN。GitHub Pages 自动部署。默认域名 https://academic.xungejiang.com ，原博客保持 https://xunge.github.io/ 。
 
 ## 本地运行
 
@@ -27,7 +27,7 @@ git remote add origin https://github.com/xunge/academic.git
 git push -u origin main
 ```
 
-若已完成 push 但 workflow 失败（例如尚未启用 Pages），配置好 Pages 后在 Actions 页面重新运行。默认项目地址一般为 https://xunge.github.io/academic/；如果用户站点使用了自定义域名，则可能继承其域名。以 Pages 显示地址为准。
+若已完成 push 但 workflow 失败（例如尚未启用 Pages），配置好 Pages 后在 Actions 页面重新运行。默认项目地址一般为 https://xunge.github.io/academic/ ；如果用户站点使用了自定义域名，则可能继承其域名。以 Pages 显示地址为准。
 
 4. 建议先在个人账号 Settings → Pages 验证 `xungejiang.com` 的所有权（按页面要求添加 TXT，保留验证记录）。详见 https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages 。
 5. **新仓库** Settings → Pages → Custom domain 填 `academic.xungejiang.com` 并保存。
