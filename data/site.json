@@ -1,21 +1,79 @@
 {
   "siteUrl": "https://academic.xungejiang.com",
-  "name": {"en":"Xunzhi Jiang","zh":"姜训智"},
-  "role": {"en":"Lecturer, Ph.D.","zh":"副教授 · 博士"},
-  "affiliation": {"en":"Northeast Forestry University","zh":"东北林业大学"},
-  "location": {"en":"Harbin, China","zh":"中国 · 哈尔滨"},
-  "tagline": {"en":"Binary analysis meets artificial intelligence.","zh":"面向二进制分析与人工智能安全的交叉研究。"},
-  "bio": {"en":"I am a lecturer at Northeast Forestry University. I received my Ph.D. and master's degrees from Harbin Institute of Technology and my bachelor's degree from Harbin Engineering University. My research focuses on binary program analysis, software vulnerability analysis, and the security of large language models and AI agents.","zh":"现为东北林业大学副教授，博士毕业于哈尔滨工业大学，本科毕业于哈尔滨工程大学。主要研究方向包括二进制程序分析、软件漏洞分析、大语言模型安全及智能体安全，关注程序语义理解与人工智能技术在网络空间安全中的交叉应用。"},
-  "avatar":"assets/avatar.svg",
-  "email":"",
-  "cv":"",
-  "links":{"GitHub":"https://github.com/xunge","DBLP":"https://dblp.org/pid/296/6930.html","ORCID":"https://orcid.org/0000-0001-8624-8557"},
-  "blog":"https://xunge.github.io/",
-  "education":[
-    {"period":"2018–2025","title":{"en":"Ph.D. in Cyberspace Security","zh":"网络空间安全 · 博士"},"place":{"en":"Harbin Institute of Technology","zh":"哈尔滨工业大学"}},
-    {"period":"2014–2018","title":{"en":"B.S. in Software Engineering","zh":"软件工程 · 本科"},"place":{"en":"Harbin Engineering University","zh":"哈尔滨工程大学"}}
+  "name": {
+    "en": "Xunzhi Jiang",
+    "zh": "姜训智"
+  },
+  "role": {
+    "en": "Associate Professor, Ph.D.",
+    "zh": "副教授 · 博士"
+  },
+  "affiliation": {
+    "en": "Northeast Forestry University",
+    "zh": "东北林业大学"
+  },
+  "location": {
+    "en": "Harbin, China",
+    "zh": "中国 · 哈尔滨"
+  },
+  "tagline": {
+    "en": "Binary analysis meets artificial intelligence.",
+    "zh": "面向二进制分析与人工智能安全的交叉研究。"
+  },
+  "bio": {
+    "en": "I am an associate professor at Northeast Forestry University. I received my Ph.D. and master's degrees from Harbin Institute of Technology and my bachelor's degree from Harbin Engineering University. My research focuses on binary program analysis, software vulnerability analysis, and the security of large language models and AI agents.",
+    "zh": "现为东北林业大学副教授，博士毕业于哈尔滨工业大学，本科毕业于哈尔滨工程大学。主要研究方向包括二进制程序分析、软件漏洞分析、大语言模型安全及智能体安全，关注程序语义理解与人工智能技术在网络空间安全中的交叉应用。"
+  },
+  "avatar": "assets/avatar.jpg",
+  "email": "",
+  "cv": "",
+  "links": {
+    "GitHub": "https://github.com/xunge",
+    "DBLP": "https://dblp.org/pid/296/6930.html",
+    "ORCID": "https://orcid.org/0000-0001-8624-8557"
+  },
+  "blog": "https://xunge.github.io/",
+  "education": [
+    {
+      "period": "2018–2025",
+      "title": {
+        "en": "Ph.D. in Cyberspace Security",
+        "zh": "网络空间安全 · 博士"
+      },
+      "place": {
+        "en": "Harbin Institute of Technology",
+        "zh": "哈尔滨工业大学"
+      }
+    },
+    {
+      "period": "2014–2018",
+      "title": {
+        "en": "B.S. in Software Engineering",
+        "zh": "软件工程 · 本科"
+      },
+      "place": {
+        "en": "Harbin Engineering University",
+        "zh": "哈尔滨工程大学"
+      }
+    }
   ],
-  "experience":[{"period":"","title":{"en":"Lecturer","zh":"副教授"},"place":{"en":"Northeast Forestry University","zh":"东北林业大学"}}],
-  "news":[],
-  "recruitment":{"enabled":false,"en":"","zh":""}
+  "experience": [
+    {
+      "period": "",
+      "title": {
+        "en": "Associate Professor",
+        "zh": "副教授"
+      },
+      "place": {
+        "en": "Northeast Forestry University",
+        "zh": "东北林业大学"
+      }
+    }
+  ],
+  "news": [],
+  "recruitment": {
+    "enabled": true,
+    "en": "I am recruiting professional master's students in Software Engineering (085405). Students interested in binary program analysis, vulnerability discovery, large language model security, and AI agent security are welcome to contact me.",
+    "zh": "招生学科：专业学位硕士——软件工程（085405）。欢迎对二进制程序分析、软件漏洞挖掘、大语言模型安全及智能体安全等方向感兴趣的同学联系我。"
+  }
 }
